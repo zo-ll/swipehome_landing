@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://swipehome.app/sitemap.xml
+Sitemap: https://swipehome.nl/sitemap.xml
