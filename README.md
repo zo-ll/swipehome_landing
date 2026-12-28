@@ -19,7 +19,7 @@ Open http://127.0.0.1:8080/.
 | `privacy.html` | Privacy page |
 | `styles.css` | Styles; colours and fonts are the variables at the top |
 | `app.js` | Fires an event when the survey is opened (for later analytics) |
-| `assets/` | Photo and local fonts |
+| `assets/` | Local fonts |
 | `og.png` | Preview image for WhatsApp, LinkedIn and others |
 
 ## Links
