@@ -33,3 +33,8 @@ To change the survey link, replace it everywhere in `index.html` and in `privacy
 
 Every push to `main` deploys to GitHub Pages through `.github/workflows/pages.yml`.
 Custom domain: Settings, Pages, Custom domain: `swipehome.nl`.
+
+## Contributing
+
+Issues are welcome. Pull requests are not accepted.
+See [CONTRIBUTING.md](.github/CONTRIBUTING.md).
